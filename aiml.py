@@ -1,1 +1,1 @@
-print("Artificial Intelligence")
+print("artificial intelligence")
